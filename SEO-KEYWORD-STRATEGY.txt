@@ -1,0 +1,81 @@
+AUTHORVEYRA GLOBAL — SEARCH INTENT & KEYWORD MAP
+Research date: 21 December 2026
+Target market: English-speaking authors internationally; refine by country after Search Console data.
+
+IMPORTANT RESEARCH LIMITATION
+The phrases below are based on live search-result language, competitor page terminology, publishing-industry guidance and common author problem statements. They are topic and intent targets, NOT verified monthly search-volume figures. Do not publish invented volume, difficulty or ranking estimates. Validate with Google Keyword Planner, Google Search Console and Google Trends after deployment.
+
+PAGE-TO-KEYWORD MAP
+
+Homepage — /
+Primary theme: publishing strategy for authors / author-focused publishing consultancy
+Related phrases: publishing consultant for authors; publishing support for authors; author growth strategy; reader growth strategy for authors
+Intent: commercial investigation / brand discovery
+
+Book marketing for authors — /book-marketing-for-authors.html
+Primary phrase: book marketing for authors
+Related: book marketing strategy for authors; book visibility for authors; book promotion strategy; author marketing strategy
+Intent: commercial investigation / informational
+Positioning note: page explains strategic guidance and assessment. Do not imply guaranteed campaign execution, sales or rankings.
+
+How to promote a self-published book — /how-to-promote-a-self-published-book.html
+Primary phrase: how to promote a self-published book
+Related: self-published book promotion; book promotion ideas for independent authors; promote an independently published book
+Intent: informational
+
+Why is my book not selling? — /why-is-my-book-not-selling.html
+Primary phrase: why is my book not selling
+Related: why isn't my book selling; how to increase book sales; book not getting readers; reasons books don't sell
+Intent: problem-aware informational / commercial investigation
+
+How to find readers for your book — /how-to-find-readers-for-your-book.html
+Primary phrase: how to find readers for your book
+Related: find an audience for my book; reach target readers; book audience research; reader discovery for authors
+Intent: informational / commercial investigation
+
+Author platform development — /author-platform-development.html
+Primary phrase: author platform development
+Related: how to build an author platform; author branding; author online presence; grow an author platform
+Intent: informational / commercial investigation
+
+Book launch strategy — /book-launch-strategy.html
+Primary phrase: book launch strategy
+Related: book launch plan; book launch checklist; book launch marketing plan; what to do before publishing a book
+Intent: informational / commercial investigation
+
+Backlist book marketing — /backlist-book-marketing.html
+Primary phrase: backlist book marketing
+Related: market older books; promote backlist titles; how to market multiple books; book catalogue strategy
+Intent: informational / commercial investigation
+
+Author website guide — /author-website-guide.html
+Primary phrase: author website
+Related: author website design; what should an author website include; author website pages; author website SEO
+Intent: informational / commercial investigation
+
+SUPPORTING SEARCH TOPICS TO DEVELOP LATER
+- book description examples and how to write a book blurb
+- how to choose Amazon book categories (only if the service scope supports accurate guidance)
+- author website SEO checklist
+- how to market a book series
+- how to promote an older book
+- book metadata explained for authors
+- author newsletter ideas and reader email list basics
+- how to prepare a book for media or podcast outreach
+
+CONTENT AND SEO RULES
+1. One main search intent per page. Do not make every page target every phrase.
+2. Use the natural wording in the title, H1, introduction and useful subheadings where appropriate.
+3. Add internal links only where they help the reader continue their research.
+4. Keep all claims accurate. No invented clients, testimonials, awards, results or guarantees.
+5. Update articles when facts, platforms or recommendations change.
+6. Add real examples and first-hand process detail only when AuthorVeyra can substantiate them.
+7. Do not buy links, generate doorway pages or publish large volumes of thin AI content.
+
+AFTER DEPLOYMENT
+- Verify the domain in Google Search Console and Bing Webmaster Tools.
+- Submit https://authorveyr.com/sitemap.xml.
+- Inspect the homepage, resource hub and each new guide for indexing.
+- Monitor queries, impressions, clicks, average position and pages in Search Console.
+- Use Keyword Planner / Trends to validate country-specific demand and seasonality.
+- Review the actual search terms every 28 days and expand pages based on real impressions and visitor questions.
